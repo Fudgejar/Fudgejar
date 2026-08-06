@@ -38,5 +38,6 @@ Trash Ssnse: AI-Based Waste Classification & Eco-Impact System
 
 📫 Contact
 
-- LinkedIn: https://www.linkedin.com/in/fajar-kamran-59166832a/
-- Email: Fajarkamran66@gmail.com
+- LinkedIn: https: www.linkedin.com/in/fajarr-kamrannn
+- Portfolio Link:  https://fajar-portfolio-kappa.vercel.app/
+- Email: Fajarrkamran66@gmail.com
